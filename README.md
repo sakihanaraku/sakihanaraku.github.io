@@ -1,4 +1,4 @@
-# りんこ/あかね's Homepage
+# りんこ's Homepage
 
 A small, hand-made personal homepage in a late-1990s / early-2000s style. It is plain HTML 4.01 and CSS 2.1, uses a table layout, and needs no JavaScript or build step to view.
 
